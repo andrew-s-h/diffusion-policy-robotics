@@ -1,0 +1,7 @@
+helpful apers
+
+Chang, Koulieris, Shum - On the Design Fundamentals of Diffusion Models: A Survey
+https://arxiv.org/abs/2306.04542
+
+Luo - Understanding Diffusion Models: A Unified Perspective (2022)
+https://arxiv.org/abs/2208.11970
