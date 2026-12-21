@@ -1,6 +1,6 @@
 # Roadmap
 
-Each step is small and has a check that tells you it's done.
+Each step is small and has a check that says when it's done.
 
 ## Phase 0: Data checks ✅
 - `inspect_data.py`: indexing and value ranges, writes `norm_stats.json`
@@ -13,7 +13,7 @@ Note: human demos end at 86–97% coverage, and only 7 of 206 cross the 95% succ
 - `normalize(x, stats)` maps values to [-1, 1], and `unnormalize` reverses it
 - Done when: a round trip on the whole dataset gives back the original values
 
-## Phase 2: Training windows
+## Phase 2: Training windws ✅
 - Cut each episode into (last 2 observations, next 16 actions) pairs. At the start and end of an episode, repeat the first or last frame to fill the window.
 - Wrap it in a PyTorch `Dataset`
 - Done when: the shapes are `(2, 18)` and `(16, 2)`, and plotting one window shows the actions continuing on from the pusher's path
@@ -33,7 +33,7 @@ Note: human demos end at 86–97% coverage, and only 7 of 206 cross the 95% succ
 ## Phase 6: Evaluation
 - Rollout loop: observe → plan 16 actions → run 8 → repeat, for up to 300 steps
 - Fixed seeds (e.g. 50). Report average max coverage first and success rate second, and save videos.
-- Done when: you have one number per checkpoint and can watch the failures
+- Done when: each checkpoint has one number and the failures can be watched
 
 ## Phase 7: Experiments (optional)
 - A plain MLP baseline that predicts one action, to show the averaging problem in practice
